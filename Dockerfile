@@ -6,7 +6,7 @@
 #
 # The build base is pinned to a patched release and its digest;
 # Dependabot's docker ecosystem tracks subsequent release/digest updates.
-FROM --platform=$BUILDPLATFORM golang:1.27.4-bookworm@sha256:4fa7c968ba93f1635670522dbb01a2c78150443e1385746924566079f36570ea AS build
+FROM --platform=$BUILDPLATFORM golang:1.27.4-bookworm@sha256:ce59b41415e2524ae99926fe1f37ce48ba8c194dcbd2a56a65436cdcefa2bd34 AS build
 
 # GOTOOLCHAIN=local: never silently download a toolchain other than the one
 # baked into the pinned image. CGO_ENABLED=0: fully static binaries.

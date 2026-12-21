@@ -6,8 +6,8 @@ require (
 	github.com/hashicorp/go-hclog v1.6.3
 	github.com/hashicorp/raft v1.8.0
 	github.com/hashicorp/raft-boltdb/v2 v2.4.2
-	github.com/zalando/go-keyring v0.2.8
-	golang.org/x/sys v0.50.0
+	github.com/zalando/go-keyring v0.2.9
+	golang.org/x/sys v0.51.0
 )
 
 require (
